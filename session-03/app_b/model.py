@@ -31,7 +31,9 @@ def build_system_prompt(settings):
 def build_messages(settings, history):
     """Put the system prompt in front of the conversation so far."""
     system_message = {"role": "system", "content": build_system_prompt(settings)}
-    return [system_message] + history
+    max_turns = settings["history"]["max_turns"]
+    recent_history = history[-2 * max_turns :]
+    return [system_message] + recent_history
 
 
 def ask_model(client, settings, history):
@@ -50,6 +52,6 @@ def ask_model(client, settings, history):
             "tokens_in": response.usage.prompt_tokens,
             "tokens_out": response.usage.completion_tokens,
         }
-    except Exception:
-        # Something went wrong with the request; let the chat keep going.
+    except Exception as exc:
+        print(f"Model request failed: {exc}")
         return None

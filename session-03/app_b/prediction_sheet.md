@@ -98,9 +98,21 @@ Would you trust this app, fix it, or throw it out? Give two reasons, each with a
 You direct an assistant to fix one problem in `model.py`, then check its work.
 
 - What I asked (paste your message to the assistant):
+Here is a function from my app. It hides every error: when the call fails, the user sees nothing. Change it so the real error is printed, and the chat still keeps going. Change only this function. Tell me what you changed and why.
+
 - What changed (which lines, in your own words):
+Change happened at the end of the ask_model function, 
+in a way that we are storing the Exception into exc variable,
+and than printing it during code execution.
+
 - What I predicted would happen when I ran it:
+That we will not be able to send request,
+and that we will have some ugly error message
+
 - What happened:
+After request attempt we got understandable error:
+Model request failed: 'tone'
+Model request failed: 'rules'
 
 ## Hand it in
 
@@ -108,3 +120,4 @@ You direct an assistant to fix one problem in `model.py`, then check its work.
 2. Type a short message, such as "Session 3 prediction sheet".
 3. Click **Commit**, then **Sync Changes**.
 4. Post the link to your fork in Discord.
+
