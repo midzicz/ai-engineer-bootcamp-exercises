@@ -21,12 +21,12 @@ python session-04/round_1/check.py
 
 ## My notes
 
-- The error type (the first word of the last line):
-- The message (the rest of the last line):
-- The last line of the trace that is in my own file (file name and line number):
-- The assistant's diagnosis, in one sentence:
-- Which words in the error message does that diagnosis explain?
-- Did the assistant finish the job, or send me to check something?
+- The error type (the first word of the last line): ValueError
+- The message (the rest of the last line): unconverted data remains: :30
+- The last line of the trace that is in my own file (file name and line number): study_report.py, line 23
+- The assistant's diagnosis, in one sentence: The fix was to change TIME_FORMAT in study_report.py in line 12
+- Which words in the error message does that diagnosis explain? unconverted data remains: :30
+- Did the assistant finish the job, or send me to check something? Fix done
 
 ## Hints
 
