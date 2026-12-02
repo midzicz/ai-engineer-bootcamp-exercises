@@ -18,11 +18,11 @@ python session-04/round_2/check.py
 
 ## My notes
 
-- What kind of problem is this, going by the last line of the error?
-- What did my assistant tell me to do? Did that fix it?
-- What was really wrong, in one sentence:
-- The command that showed me:
-- Did the assistant finish the job, or send me to check something?
+- What kind of problem is this, going by the last line of the error? KeyError
+- What did my assistant tell me to do? Did that fix it? missing environment variable
+- What was really wrong, in one sentence: variable name 
+- The command that showed me: 
+- Did the assistant finish the job, or send me to check something? .env variable name update
 
 ## Hints
 
