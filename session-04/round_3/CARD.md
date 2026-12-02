@@ -18,11 +18,11 @@ python session-04/round_3/deploy_check.py
 
 ## My notes
 
-- The error type and message on the clean machine:
-- Why the app works in my Codespace:
-- What I changed, and in which file:
-- The two environments in this round are:
-- Did the assistant finish the job, or send me to check something?
+- The error type and message on the clean machine: ModuleNotFoundError: No module named 'tabulate'
+- Why the app works in my Codespace: because needed library is installed there already
+- What I changed, and in which file: added tabulate in root requirements.txt file and installed tabulate to my venv
+- The two environments in this round are: clean one without tabulate, and venv with tabulate
+- Did the assistant finish the job, or send me to check something? Codex pointed out to install the missing tabulate library
 
 ## Hints
 
