@@ -28,9 +28,9 @@ for question in QUESTIONS:
 
     except PracticeAPIError as error:
         logging.warning("API request failed: question=%r error=%s", question, error)
-        # print(f"Something went wrong. Try again in a bit.")
 
     except Exception as error:
         logging.exception("Unexpected error: question=%r error=%s", question, error)
-        # print(f"Something went wrong: {error}")
         raise
+
+    sleep(2)  # Wait a bit before asking the next question

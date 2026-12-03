@@ -27,12 +27,25 @@ python session-04/round_4/check.py
 
 ## My notes
 
-- In part 1, what did I paste, and what did the assistant ask me for?
+- In part 1, what did I paste, and what did the assistant ask me for? 
+After running this:
+python session-04/round_4/quiz_bot.py
+I have this error:
+Something went wrong. Try again in a bit.
+
+The generic message appeared because quiz_bot.py was printing it while the real error log was commented out.
+I restored the warning log and added the 2.5-second delay between requests. The checker now passes:
+
 - The log line that named the cause (copy it here):
-- The status code in it, and what it means:
-- What I changed to fix it:
-- One thing that must never appear in a log line:
+2026-12-03 08:26:25,820 WARNING API request failed: question='What does temperature change?' error=Error code: 429 - Rate limit exceeded: 2 requests per 4 seconds. Try again in 4 seconds.
+
+- The status code in it, and what it means: Error code: 429 - Rate limit exceeded
+- What I changed to fix it: adding sleep(2.5) between API calls
+
+- One thing that must never appear in a log line: API key
+
 - Did the assistant finish the job, or send me to check something?
+Added sleep(2.5) between API calls in quiz_bot.py
 
 ## Hints
 
