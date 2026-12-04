@@ -39,11 +39,16 @@ python ../check.py
 
 ## My notes
 
-- Where the key was (the commit's short code and its message):
-- The command that showed me the key:
-- Why deleting the line did not fix it:
-- The three steps of the response, in order:
-- Did the assistant finish the job, or send me to check something?
+- Where the key was (the commit's short code and its message): 09fbdc5 Add settings
+
+- The command that showed me the key: git log -p -- .env
+
+- Why deleting the line did not fix it: because .env is not in .gitignore, .env is still tracked by Git
+
+- The three steps of the response, in order: rotate key, stop tracking .env in git, add .env to .gitignore
+
+- Did the assistant finish the job, or send me to check something? all is done
+PASS: Round 5. The new key is safe, and Git will not pick up .env again.
 
 ## Hints
 
